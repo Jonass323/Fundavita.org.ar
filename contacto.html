@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" href="img/fundavita_-_aplicaciones_basicas.png" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Fundavita</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+     <!-- ============ HEADER FUNDAVITA (restaurado y compatible) ============ -->
+<header class="header-fundavita">
+  <div class="container topbar">
+    <div class="brand">
+      <a href="index.html"><img src="img/logof.png" alt="Logo Fundación Fundavita"></a>
+    </div>
+
+    <nav aria-label="Menú principal" class="main-nav">
+      <ul class="menu">
+        <li class="has-submenu">
+          <a href="#">La Fundación</a>
+          <ul class="submenu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <a href="#">Programas</a>
+          <ul class="submenu">
+            <li><a href="apoyo.html">Apoyo al paciente</a></li>
+            <li><a href="salud.html">Tecnología en salud</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <a href="#">Investigación</a>
+          <ul class="submenu">
+            <li><a href="proyectos.html">Proyectos actuales</a></li>
+            <li><a href="pub.html">Publicaciones</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <a href="#">Colaborá</a>
+          <ul class="submenu">
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="donar.html">Doná</a></li>
+            <li><a href="empresas.html">Empresas</a></li>
+            <li><a href="voluntariado.html">Voluntariado</a></li>
+          </ul>
+        </li>
+        <li><a href="merch.html" class="cta">🛍️ Tienda Online</a></li>
+      </ul>
+    </nav>
+
+
+    <!-- Espacio para íconos de redes (vacío por ahora) -->
+    <div class="header-social" aria-hidden="true"></div>
+  </div>
+  <!-- ===== BOTÓN HAMBURGUESA ===== -->
+<button class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+<!-- ===== MENÚ MÓVIL ===== -->
+<div class="mobile-menu" id="mobileMenu">
+
+  <div class="mobile-item has-submenu-mobile">
+    <span>La Fundación</span>
+    <ul class="mobile-submenu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+    </ul>
+  </div>
+
+  <div class="mobile-item has-submenu-mobile">
+    <span>Programas</span>
+    <ul class="mobile-submenu">
+      <li><a href="apoyo.html">Apoyo al paciente</a></li>
+      <li><a href="salud.html">Tecnología en salud</a></li>
+    </ul>
+  </div>
+
+  <div class="mobile-item has-submenu-mobile">
+    <span>Investigación</span>
+    <ul class="mobile-submenu">
+      <li><a href="proyectos.html">Proyectos actuales</a></li>
+      <li><a href="pub.html">Publicaciones</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+    </ul>
+  </div>
+
+  <div class="mobile-item has-submenu-mobile">
+    <span>Colaborá</span>
+    <ul class="mobile-submenu">
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="donar.html">Doná</a></li>
+            <li><a href="empresas.html">Empresas</a></li>
+            <li><a href="voluntariado.html">Voluntariado</a></li>
+    </ul>
+  </div>
+  <a class="mobile-link" href="merch.html">🛍️ Tienda Online</a>
+
+</div>
+
+
+</header>
+
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <section class="contact-hero">
+    <div class="container">
+      <h1 class="animate-title">Contacto</h1>
+
+      <p>Tu mensaje puede hacer la diferencia. Comunicate con nosotros para colaborar, consultar o sumarte a las campañas de Fundavita.</p>
+    </div>
+  </section>
+
+  <!-- FORMULARIO DE CONTACTO -->
+  <section class="contact-form">
+    <div class="container">
+      <div class="form-grid">
+        <form action="https://formspree.io/f/mqaogzla" method="POST">
+
+  <label for="nombre">Nombre completo</label>
+  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+  <label for="email">Correo electrónico</label>
+  <input type="email" id="email" name="email" placeholder="Tu correo" required>
+
+  <label for="motivo">Motivo de consulta</label>
+  <select id="motivo" name="motivo" required>
+    <option value="" disabled selected>Seleccionar...</option>
+    <option value="donar">Quiero donar</option>
+    <option value="voluntariado">Quiero ser voluntario</option>
+    <option value="ayuda">Necesito ayuda / apoyo al paciente</option>
+    <option value="informacion">Solicito información general</option>
+    <option value="empresa">Soy una empresa / alianzas</option>
+    <option value="otros">Otros</option>
+  </select>
+
+  <label for="mensaje">Mensaje</label>
+  <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje aquí..." required></textarea>
+
+  <button type="submit" class="cta">Enviar mensaje</button>
+</form>
+
+
+
+        <div class="contact-info">
+          <h2>Información de contacto</h2>
+          <p><strong>Dirección:</strong> Perú 1486, Ciudad de Mendoza, Argentina</p>
+          <p><strong>Teléfono:</strong> +54 261 5999440</p>
+          <p><strong>Email:</strong> info@fundavita.org.ar</p>
+
+          <div class="social">
+            <a href="https://www.facebook.com/Fundavita" target="_blank">📘 Facebook</a><br>
+            <a href="https://www.instagram.com/fundavita" target="_blank">📸 Instagram</a><br>
+            <a href="https://www.youtube.com/@fundavita" target="_blank">▶️ YouTube</a>
+          </div>
+
+          <div class="mapa">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3307.039346617253!2d-68.835991!3d-32.881742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x967e091736b800af%3A0x59befa3a9f71da4c!2sFundavita!5e0!3m2!1ses!2sar!4v1700000000000"
+    width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy">
+  </iframe>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTÓN FLOTANTE WHATSAPP -->
+  <a href="https://api.whatsapp.com/send/?phone=5492613330115&text=Hola+FUNDAVITA%2C+mi+nombre+es&type=phone_number&app_absent=0" class="floating-whatsapp" target="_blank" title="Chateá con nosotros">
+    <img src="img/whatsapp_logo_icon_186881.png" alt="WhatsApp">
+  </a>
+
+
+  <a href="https://link.mercadopago.com.ar/fundavita" class="floating-donate" target="_blank">
+  💜 Donar
+  <script src="script.js"></script>
+</a>
+  <!-- ================= FOOTER ================= -->
+<footer class="footer-fundavita">
+  <div class="container footer-content">
+  
+
+    <!-- Enlaces -->
+    <ul class="footer-links">
+      <li><a href="prensa.html">Centro de Prensa</a></li>
+      <li><a href="alianzas.html">Alianzas</a></li>
+      <li><a href="novedades.html">Novedades</a></li>
+      <li><a href="terminos.html">Términos y Condiciones</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+
+    <!-- Redes sociales -->
+    <div class="footer-social">
+      <a href="linkedin.com/company/fundavita---fundaci-n-por-la-vida-y-contra-el-c-ncer/?viewAsMember=true" target="_blank"><img src="img/Linkedin-logo-on-transparent-PNG-.png" alt="LinkedIn"></a>
+      <a href="instagram.com/fundavita/" target="_blank"><img src="img/18246125_v982-d3-04.jpg" alt="Instagram"></a>
+      <a href="https://www.facebook.com/Fundavita" target="_blank"><img src="img/Facebook_Logo_2023.png" alt="Facebook"></a>
+      <a href="https://x.com/fundavita" target="_blank"><img src="img/transparent-x-logo-cross-design-black-and-white-photograph-sim-black-and-white-cross-with-letters-x-and-1710898892931.webp" alt="X"></a>
+      <a href="https://www.youtube.com/@fundavita/videos" target="_blank"><img src="img/1000_F_304060171_OUUSKIITlOLRgnDI1EFO8eSZqOHab6Iq.jpg" alt="YouTube"></a>
+      <a href="https://api.whatsapp.com/send/?phone=5492613330115&text=Hola+FUNDAVITA%2C+mi+nombre+es&type=phone_number&app_absent=0" target="_blank"><img src="img/whatsapp_logo_icon_186881.png" alt="WhatsApp"></a>
+    </div>
+  </div>
+</footer>
+
